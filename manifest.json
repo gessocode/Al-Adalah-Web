@@ -1,11 +1,11 @@
 {
     "name": "Adala Restaurant — مطعم العدالة",
-    "short_name": "Adala Restaurant",
+    "short_name": "Adala",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#16191F",
     "theme_color": "#C99A2E",
-    "description": "Al Adalah Smart Restaurant ERP & Delivery Platform",
+    "description": "مطعم العدالة — الحليلة، الأحساء | منصة الطلب والتوصيل الذكية",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

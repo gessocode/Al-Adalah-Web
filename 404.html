@@ -1,48 +1,61 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
   <base href="/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="Adala Restaurant — Smart Restaurant ERP & Delivery Platform">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#C99A2E">
+  <meta name="description" content="مطعم العدالة — الحليلة، الأحساء: أشهى المشويات العربية، الكبسة بالزعفران، المضبي، والمطبخ الهندي والبيتزا. اطلب الآن توصيل أو سفري أو حجز طاولات وجلسات.">
+  <meta name="keywords" content="مطعم العدالة, Adala Restaurant, مطعم العدالة الحليلة, مطاعم الأحساء, مشويات, كبسة, مندي, توصيل طعام الأحساء, Al Adalah Restaurant">
+  <link rel="canonical" href="https://al-adalah-web.mohmmadhessin22.workers.dev/">
 
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
+  <!-- OpenGraph / WhatsApp / Social Preview -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:site_name" content="Adala Restaurant — مطعم العدالة">
+  <meta property="og:title" content="مطعم العدالة — الحليلة، الأحساء | Adala Restaurant">
+  <meta property="og:description" content="اطلب الآن من مطعم العدالة بالحليلة، الأحساء — مشويات، كبسة، مندي، مطبخ هندي وبيتزا مع توصيل سريع ومتابعة فورية.">
+  <meta property="og:url" content="https://al-adalah-web.mohmmadhessin22.workers.dev/">
+  <meta property="og:image" content="https://al-adalah-web.mohmmadhessin22.workers.dev/icons/Icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="مطعم العدالة — الحليلة، الأحساء | Adala Restaurant">
+  <meta name="twitter:description" content="أشهى المشويات والأطباق السعودية والهندية في الحليلة، الأحساء — اطلب أونلاين الآن.">
 
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
+  <!-- iOS / PWA meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="Adala Restaurant">
+  <meta name="apple-mobile-web-app-title" content="Adala">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>Adala Restaurant</title>
+  <title>مطعم العدالة — الحليلة، الأحساء | Adala Restaurant</title>
   <link rel="manifest" href="manifest.json">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "مطعم العدالة — Adala Restaurant",
+      "alternateName": ["Adala", "Al Adalah Restaurant", "مطعم العدالة الحليلة"],
+      "url": "https://al-adalah-web.mohmmadhessin22.workers.dev/",
+      "image": "https://al-adalah-web.mohmmadhessin22.workers.dev/icons/Icon-512.png",
+      "telephone": "+966545591724",
+      "servesCuisine": ["Saudi", "Arabic Grill", "Indian", "Pizza", "Burgers"],
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Al-Hulaylah",
+        "addressLocality": "Al-Ahsa",
+        "addressRegion": "Eastern Province",
+        "addressCountry": "SA"
+      }
+    }
+  </script>
 </head>
 <body>
   <!--
