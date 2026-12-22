@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://al-adalah-web.mohmmadhessin22.workers.dev/sitemap.xml
+Sitemap: https://al-adalah-web.aladalah.workers.dev/sitemap.xml

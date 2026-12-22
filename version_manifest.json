@@ -3,9 +3,9 @@
   "buildNumber": 1,
   "minSupportedBuild": 1,
   "mandatory": false,
-  "releasedAt": "2026-12-23T00:15:00+03:00",
-  "releaseNotesAr": "إصدار الإنتاج مع شاشة تحميل فورية + SEO جوجل + المزامنة اللحظية + مراجعة مدى والنقدي.",
-  "webUrl": "https://al-adalah-web.mohmmadhessin22.workers.dev/",
+  "releasedAt": "2026-12-23T01:12:00+03:00",
+  "releaseNotesAr": "إصدار الإنتاج الرسمي على al-adalah-web.aladalah.workers.dev مع SEO كامل وشاشة تحميل فورية.",
+  "webUrl": "https://al-adalah-web.aladalah.workers.dev/",
   "githubReleasesUrl": "https://github.com/gessocode/Al-Adalah-Web/releases/latest",
   "androidApkUrl": "https://github.com/gessocode/Al-Adalah-Web/releases/latest/download/adala-android.apk",
   "windowsExeUrl": "https://github.com/gessocode/Al-Adalah-Web/releases/latest/download/adala-windows.zip"
