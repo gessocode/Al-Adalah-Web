@@ -1,11 +1,11 @@
 {
-    "name": "Adala Restaurant — مطعم العدالة",
-    "short_name": "Adala",
+    "name": "Rukn Al Adalah — مطعم ركن العدالة",
+    "short_name": "ركن العدالة",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#16191F",
     "theme_color": "#C99A2E",
-    "description": "مطعم العدالة — الحليلة، الأحساء | منصة الطلب والتوصيل الذكية",
+    "description": "مطعم ركن العدالة — الحليلة، الأحساء | منصة الطلب والتوصيل الذكية",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
