@@ -1,7 +1,8 @@
 {
     "name": "Rukn Al Adala Restaurant — مطعم ركن العدالة",
     "short_name": "ركن العدالة",
-    "start_url": ".",
+    "start_url": "/",
+    "scope": "/",
     "display": "standalone",
     "background_color": "#16191F",
     "theme_color": "#C99A2E",
