@@ -1,6 +1,31 @@
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Permissions-Policy: camera=(), microphone=(), payment=(), usb=(), geolocation=(self)
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://raw.githubusercontent.com https://api.github.com https://nominatim.openstreetmap.org https://al-adalah-web.aladalah.workers.dev; worker-src 'self' blob:
+/
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 /index.html
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 /intro
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/login
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/staff-login
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/customer
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/pos
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/kds
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/tables
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/driver
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/admin
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 /flutter_bootstrap.js
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
@@ -8,9 +33,13 @@
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 /version_manifest.json
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/manifest.json
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
+/version.json
+  Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 /main.dart.js
   Cache-Control: public, max-age=0, must-revalidate
 /canvaskit/*
   Cache-Control: public, max-age=31536000, immutable
 /assets/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600, must-revalidate

@@ -1,13 +1,15 @@
 {
     "name": "Rukn Al Adala Restaurant — مطعم ركن العدالة",
     "short_name": "ركن العدالة",
+    "dir": "rtl",
+    "lang": "ar",
     "start_url": "/",
     "scope": "/",
     "display": "standalone",
-    "background_color": "#16191F",
-    "theme_color": "#C99A2E",
+    "background_color": "#0E131D",
+    "theme_color": "#C8431D",
     "description": "مطعم ركن العدالة — الحليلة، الأحساء | منصة الطلب والتوصيل الذكية",
-    "orientation": "portrait-primary",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
