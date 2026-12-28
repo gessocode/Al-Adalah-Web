@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "buildNumber": 1,
-  "minSupportedBuild": 1,
+  "version": "1.0.1",
+  "buildNumber": 4002,
+  "minSupportedBuild": 4002,
   "mandatory": false,
-  "releasedAt": "2026-12-28T23:25:00+03:00",
-  "releaseNotesAr": "الإصدار التشغيلي النهائي (Pass 22): أيقونة تخطي متجهية متطابقة عبر الويب والهاتف وسطح المكتب بدون كاش خطوط، تنبيهات فورية بالصوت والبانر عند فتح أي بوابة لأول مرة بعد طلبات سابقة أثناء الإغلاق، مزامنة لحظية شاملة للجداول الإدارية، وتصفير نظيف بالكامل للنظام لبدء التشغيل الفعلي.",
+  "releasedAt": "2026-12-29T01:00:00+03:00",
+  "releaseNotesAr": "الإصدار الإنتاجي المعتمد (Pass 23): توحيد مسار السفري والمحلي في الكاشير بدون تعارض الطاولات، فك تعطل الطابعة أو درج النقود RJ11 (قناة 01)، تقارير PDF/Excel عربية مصححة الأعمدة ومشاركة واتساب فورية، تفعيل التحديث المباشر بضغطة واحدة عبر جميع المنصات، وأمان وموثوقية عالية للأداء الفوري.",
   "webUrl": "https://al-adalah-web.aladalah.workers.dev/",
   "githubReleasesUrl": "https://github.com/gessocode/Al-Adalah-Web/releases/latest",
-  "androidApkUrl": "https://tctfwqhtruvsihkvamzh.supabase.co/storage/v1/object/public/app-releases/android/adala-android-arm64-v8a.apk",
-  "windowsExeUrl": "https://tctfwqhtruvsihkvamzh.supabase.co/storage/v1/object/public/app-releases/windows/adala-windows.zip"
+  "androidApkUrl": "https://github.com/gessocode/Al-Adalah-Web/releases/latest/download/Rukn_Al_Adalah_v1.0.0.apk",
+  "windowsExeUrl": "https://github.com/gessocode/Al-Adalah-Web/releases/latest/download/adala-windows.zip"
 }
