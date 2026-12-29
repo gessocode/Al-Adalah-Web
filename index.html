@@ -67,7 +67,7 @@
     <div style="width:190px;height:4px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden;">
       <div style="width:55%;height:100%;background:linear-gradient(90deg,#C99A2E,#F2D06B);border-radius:99px;animation:adalaLoad 1.2s ease-in-out infinite alternate;"></div>
     </div>
-    <button id="adala-retry-btn" onclick="window.location.reload(true)" style="display:none;margin-top:18px;padding:10px 20px;border-radius:999px;border:1px solid #C99A2E;background:#C8431D;color:#FFFFFF;font-weight:700;cursor:pointer;">إعادة تحميل الصفحة</button>
+    <button id="adala-retry-btn" onclick="window.location.reload()" style="display:none;margin-top:18px;padding:10px 20px;border-radius:999px;border:1px solid #C99A2E;background:#C8431D;color:#FFFFFF;font-weight:700;cursor:pointer;">إعادة تحميل الصفحة</button>
   </div>
   <style>@keyframes adalaLoad{from{transform:translateX(-25%)}to{transform:translateX(100%)}}@keyframes adalaCrest{from{transform:scale(.95)}to{transform:scale(1.04)}}</style>
   <script>
@@ -92,7 +92,7 @@
     (function () {
       var boot = function () {
         var s = document.createElement('script');
-        s.src = '/flutter_bootstrap.js?v=' + Date.now();
+        s.src = '/flutter_bootstrap.js';
         s.async = true;
         s.onerror = function () {
           var st = document.getElementById('adala-loader-status');
